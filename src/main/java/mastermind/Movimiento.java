@@ -1,5 +1,4 @@
 package mastermind;
 
-public record Movimiento() {
-    Movimient(String, int, int)
+public record Movimiento(String intento, int colocadas, int descolocadas) {
 }
